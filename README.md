@@ -1,16 +1,13 @@
 # Rotex / Daikin - HPSU / Altherma - Serial (Erweiterung)
 
-> [!CAUTION]
-> ### Diese Komponente wird nicht mehr weiterentwickelt
+> [!NOTE]
+> Dieses Projekt ist ein Fork von [wrfz/esphome-components](https://github.com/wrfz/esphome-components)
+> und wird hier von [Trunks1982](https://github.com/Trunks1982) weitergepflegt (z. B. Anpassungen an
+> neue ESPHome-Versionen). Vielen Dank an wrfz für die ursprüngliche Entwicklung!
 >
-> Der Nachfolger ist die Home-Assistant-Integration
-> **[Daikin Heat Pump Control](https://github.com/wrfz/daikin-heat-pump-control)**. Sie liest die
-> serielle Schnittstelle (UART) und den CAN-Bus selbst aus und bringt das Dashboard als Panel und als
-> Card mit; auf dem ESP32 läuft statt dieser Komponente nur noch eine kleine Bridge-Firmware. Die
-> Verkabelung bleibt gleich. Die
-> [Migrationsanleitung](https://github.com/wrfz/daikin-heat-pump-control/blob/main/docs/migration.de.md)
-> übernimmt den Verlauf der bisherigen Entities. Diese Komponente funktioniert weiter wie bisher, bekommt
-> aber keine Updates oder Fehlerbehebungen mehr.
+> wrfz entwickelt die Komponente selbst nicht mehr weiter; der Nachfolger dort ist die
+> Home-Assistant-Integration **[Daikin Heat Pump Control](https://github.com/wrfz/daikin-heat-pump-control)**
+> ([Migrationsanleitung](https://github.com/wrfz/daikin-heat-pump-control/blob/main/docs/migration.de.md)).
 
 <br>
 
@@ -18,7 +15,7 @@
 Die Steuerung und der Datenzugriff erfolgen wahlweise über den integrierten Webserver oder bequem über Home Assistant bzw. ioBroker.
 Mehrsprachensupport ermöglicht es, alle Sensoren flexibel in der gewünschten Sprache zu definieren.
 
-Dieses Projekt erweitert die Möglichkeit, die Luftwärmepumpe seriell auszulesen und damit zusätzlich Informationen zum Kältekreis zu erhalten. Das Auslesen der CAN-Daten sowie die Steuerung der Wärmepumpe sind hier beschrieben: [Daikin-Rotex-HPSU-CAN-Seriell](https://github.com/Trunks1982/Daikin-Rotex-HPSU-CAN-Seriell). Dort findest du detaillierte Anleitungen (Standalone oder in Kombination mit Home Assistant), um die CAN-Komponente mit ESPHome auf einen ESP32 zu flashen. Das Flashen der seriellen Komponente erfolgt auf ähnliche Weise, wobei die [YAML-Datei](https://github.com/wrfz/esphome-components/blob/main/examples/full_de.yaml) aus diesem Projekt verwendet wird.
+Dieses Projekt erweitert die Möglichkeit, die Luftwärmepumpe seriell auszulesen und damit zusätzlich Informationen zum Kältekreis zu erhalten. Das Auslesen der CAN-Daten sowie die Steuerung der Wärmepumpe sind hier beschrieben: [Daikin-Rotex-HPSU-CAN-Seriell](https://github.com/Trunks1982/Daikin-Rotex-HPSU-CAN-Seriell). Dort findest du detaillierte Anleitungen (Standalone oder in Kombination mit Home Assistant), um die CAN-Komponente mit ESPHome auf einen ESP32 zu flashen. Das Flashen der seriellen Komponente erfolgt auf ähnliche Weise, wobei die [YAML-Datei](https://github.com/Trunks1982/esphome-components/blob/main/examples/full_de.yaml) aus diesem Projekt verwendet wird.
 
 ## Homeassistant - Dashboard
 [![Bild 1](images/ha-dashboard-thumb.png)](images/ha-dashboard.png)

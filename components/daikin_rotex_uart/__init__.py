@@ -20,7 +20,7 @@ import subprocess
 import logging
 import os
 
-CODEOWNERS = ["@wrfz"]
+CODEOWNERS = ["@Trunks1982"]
 AUTO_LOAD = ["binary_sensor", "json", "sensor", "text_sensor"]
 DEPENDENCIES = ["uart"]
 

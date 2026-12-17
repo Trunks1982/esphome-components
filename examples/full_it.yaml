@@ -8,7 +8,7 @@ esp32:
     type: arduino
 
 external_components:
-  - source: github://wrfz/esphome-components
+  - source: github://Trunks1982/esphome-components
     components: [daikin_rotex_uart]
     refresh: 0s
 

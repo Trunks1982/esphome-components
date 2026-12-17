@@ -8,7 +8,7 @@ from esphome.components.logger import request_log_listener
 
 DEPENDENCIES = ["logger"]
 
-CODEOWNERS = ["@wrfz"]
+CODEOWNERS = ["@Trunks1982"]
 boot_logger_ns = cg.esphome_ns.namespace("boot_logger")
 
 CONF_HEAP_LIMIT = "heap_limit"
