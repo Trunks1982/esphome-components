@@ -41,7 +41,7 @@ requests (`test_uart.py`), protocol detection and the S protocol (`test_s_protoc
 
 ```sh
 python3 -m venv .venv && . .venv/bin/activate
-pip install esphome==2026.11.0 pytest pytest-asyncio
+pip install esphome==2026.12.1 pytest pytest-asyncio
 cd test/host
 pytest
 ```
